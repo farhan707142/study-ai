@@ -20,7 +20,7 @@ st.set_page_config(page_title="StudyMate AI", page_icon="📚", layout="wide")
 st.title("📚 StudyMate AI")
 st.caption("Upload a PDF and turn it into explanations, revision material, and presentations.")
 
-DEFAULT_MODEL = os.getenv("GROQ_MODEL", "model="openai/gpt-oss-120b"")
+DEFAULT_MODEL = os.getenv("GROQ_MODEL", "model="openai/gpt-oss-120b")
 
 def get_client():
     key = st.session_state.get("groq_key") or os.getenv("GROQ_API_KEY")
